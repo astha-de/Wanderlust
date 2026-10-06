@@ -195,3 +195,14 @@
   -webkit-transition: background-position .7s;
   transition: background-position .7s;
 }
+
+@media (max-width: 480px) {
+    .starability-slot {
+        width: 150px;
+        max-width: 100%;
+    }
+
+    .starability-result {
+        max-width: 100%;
+    }
+}
